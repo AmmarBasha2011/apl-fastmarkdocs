@@ -1,0 +1,20 @@
+{
+  "name": "fastmarkdocs",
+  "package": "fastmarkdocs",
+  "version": "1.0.0",
+  "title": "مكتبة fastmarkdocs للغة APL",
+  "description": "مكتبة fastmarkdocs للغة APL. كلمات عربية للغة APL تلف حزمة fastmarkdocs.",
+  "entry": "fastmarkdocs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastmarkdocs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastmarkdocs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastmarkdocs"
+}
